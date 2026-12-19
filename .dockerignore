@@ -1,0 +1,6 @@
+**/__pycache__/
+**/.packages/
+.git/
+.github/
+*.ps1
+*.md
